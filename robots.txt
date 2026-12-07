@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://karinaolivez.github.io/clinica-estetica-landing/sitemap.xml
+Sitemap: https://dralaissantiago.com.br/sitemap.xml

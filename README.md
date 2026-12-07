@@ -11,7 +11,7 @@ Site estático (HTML/CSS/JS puro), sem backend, sem custo de servidor. A automa�
 ## Medição e domínio próprio
 
 - **Medição:** em `script.js`, preencha `CLINIC.analytics` (`ga4Id` e/ou `metaPixelId`). Vazio = desligado. Ao ativar, cada clique no WhatsApp é registrado. Ao ativar, inclua aviso de cookies (LGPD).
-- **Ao trocar para o domínio próprio** (ex: peledenovela.com.br), atualize a URL em `index.html` (`canonical`, `og:url`, `og:image` e `url`/`image` do JSON-LD), em `sitemap.xml` e em `robots.txt`.
+- **Domínio:** o site usa `dralaissantiago.com.br` (registro.br, DNS apontando para o GitHub Pages; arquivo `CNAME` na raiz, não apagar).
 
 ## Fotos incluídas
 
